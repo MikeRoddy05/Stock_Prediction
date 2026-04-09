@@ -66,6 +66,7 @@ print("Shape before reshape:", X_train.shape)
 X_train = np.array(X_train)
 
 
+
 ## BUILD REGRESSION AND RNN MODEL ##
 
 input = Input(shape=(60, len(features)))
